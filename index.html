@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Erick. | Holiday promo design for local businesses in Plano</title>
+<title>Erick. | Promo design for local businesses in Plano</title>
 <meta name="description" content="Flyers, Instagram posts, animated Reels, emails and text blasts for local shops in Plano and DFW. Branded to you and ready in 24 hours.">
 <meta property="og:title" content="Erick. | Promo design for local businesses">
-<meta property="og:description" content="Holiday promos that get people through your door. Plano &amp; DFW.">
+<meta property="og:description" content="Promos that get people through your door. Plano &amp; DFW.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%232340FF%22/%3E%3Ctext x=%2233%22 y=%2246%22 text-anchor=%22middle%22 font-family=%22Arial,sans-serif%22 font-weight=%22700%22 font-size=%2240%22 fill=%22white%22%3EE%3Ctspan fill=%22%23121212%22%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,9 +19,37 @@ a{color:#2340FF}a:hover{color:#1A2FC0}
 @media (max-width: 620px){.card-wrap{zoom:0.6}}
 @media (max-width: 400px){.card-wrap{zoom:0.55}}
 dialog::backdrop{background:rgba(18,18,18,0.55)}
+
+/* Holiday mode: shown only while the season is on (see SEASON below) */
+.holiday-only{display:none}
+body.holiday .holiday-only{display:block}
+body.holiday span.holiday-only{display:inline}
+body.holiday .hero{background:#123F2A;color:#FFF8EC;border-radius:32px;padding:96px 56px 72px !important;margin-bottom:96px;overflow:hidden}
+body.holiday .hero .eyebrow{color:#F3C969 !important}
+body.holiday .hero .sub{color:#DDEBDF !important}
+body.holiday .hero .hl{color:#F3C969}
+body.holiday .hero .hero-h1{max-width:820px !important}
+body.holiday .hero .btn-primary{background:#C8102E !important}
+body.holiday .hero .btn-ghost{border-color:#FFF8EC !important;color:#FFF8EC !important}
+body.holiday .nav-quote{background:#C8102E !important}
+body.holiday #contact{background:#B3122E !important}
+body.holiday #contact button{color:#B3122E !important}
+.lights{position:absolute;left:0;right:0;top:0;height:46px;pointer-events:none}
+body.holiday .lights{display:flex !important;justify-content:space-around;align-items:flex-start;border-top:2px solid #2E5E44}
+.bulb{width:12px;height:18px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;position:relative;animation:twinkle 2.4s ease-in-out infinite}
+.bulb::before{content:"";position:absolute;left:3px;top:-5px;width:6px;height:6px;background:#2E5E44;border-radius:2px}
+@keyframes twinkle{0%,100%{opacity:1;filter:drop-shadow(0 0 6px currentColor)}50%{opacity:.45;filter:none}}
+.snow{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.flake{position:absolute;top:-10px;border-radius:50%;background:#FFFFFF;opacity:.85;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--drift),calc(var(--h) + 20px))}}
+.ornaments{position:absolute;right:36px;top:0;pointer-events:none}
+@media (max-width:760px){body.holiday .hero{padding:80px 24px 56px !important;border-radius:24px}.ornaments{display:none !important}}
+@media (prefers-reduced-motion:reduce){.flake,.bulb{animation:none}}
 </style>
 </head>
 <body>
+<div class="holiday-only" style="background: #14532D; color: #FFF4D6; font-family: Inter, sans-serif; font-size: 15px; font-weight: 600; text-align: center; padding: 12px 20px; line-height: 1.4">Holiday promos are booking now. <a href="#contact" style="color: #FFD978">Get yours before Christmas →</a></div>
+<div class="holiday-only" aria-hidden="true" style="height: 8px; background: repeating-linear-gradient(135deg, #C8102E 0 14px, #FFFFFF 14px 22px, #14532D 22px 36px, #FFFFFF 36px 44px)"></div>
 <div style="background: #F6F6F3; color: #121212; font-family: Inter, sans-serif">
 <div style="max-width: 1232px; margin: 0 auto; padding: 0 24px; box-sizing: border-box">
 
@@ -30,17 +58,22 @@ dialog::backdrop{background:rgba(18,18,18,0.55)}
 <nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 16px">
 <a href="#work" style="color: #121212; text-decoration: none">Work</a>
 <a href="#pricing" style="color: #121212; text-decoration: none">Pricing</a>
-<button type="button" data-quote style="font-family: inherit; font-size: inherit; border: 0; cursor: pointer; background: #121212; color: #FFFFFF; font-weight: 600; padding: 12px 22px; border-radius: 999px">Get a quote</button>
+<button type="button" data-quote class="nav-quote" style="font-family: inherit; font-size: inherit; border: 0; cursor: pointer; background: #121212; color: #FFFFFF; font-weight: 600; padding: 12px 22px; border-radius: 999px">Get a quote</button>
 </nav>
 </header>
 
-<section style="padding: 72px 0 96px; display: flex; flex-direction: column; gap: 28px">
-<p style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2340FF">Promo design · Plano &amp; DFW</p>
-<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(44px, 7vw, 88px); line-height: 1; letter-spacing: -0.03em; max-width: 960px">Holiday promos that get people through your door.</h1>
-<p style="margin: 0; font-size: 20px; line-height: 1.55; color: #45464D; max-width: 680px">Flyers, Instagram posts, animated Reels, emails and text blasts for local shops, restaurants and service businesses. Branded to you and ready to post in 24 hours.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<button type="button" data-quote style="font-family: inherit; font-size: inherit; border: 0; cursor: pointer; background: #2340FF; color: #FFFFFF; font-weight: 600; padding: 16px 28px; border-radius: 999px">Get a free mockup</button>
-<a href="#work" style="border: 1.5px solid #121212; color: #121212; text-decoration: none; font-weight: 600; padding: 15px 28px; border-radius: 999px">See the work</a>
+<section class="hero" style="padding: 72px 0 96px; display: flex; flex-direction: column; gap: 28px; position: relative">
+<div class="holiday-only lights" aria-hidden="true"></div>
+<div class="holiday-only snow" aria-hidden="true"></div>
+<div class="holiday-only ornaments" aria-hidden="true">
+<svg viewBox="0 0 180 260" width="180" height="260"><g stroke="#F3C969" stroke-width="2"><line x1="30" y1="0" x2="30" y2="120"/><line x1="95" y1="0" x2="95" y2="190"/><line x1="155" y1="0" x2="155" y2="80"/></g><rect x="22" y="116" width="16" height="10" rx="2" fill="#F3C969"/><circle cx="30" cy="150" r="26" fill="#C8102E"/><path d="M10 148 q20 10 40 0" stroke="#FFF8EC" stroke-width="3" fill="none" opacity=".7"/><rect x="87" y="186" width="16" height="10" rx="2" fill="#F3C969"/><circle cx="95" cy="222" r="32" fill="#F3C969"/><circle cx="84" cy="212" r="7" fill="#FFF8EC" opacity=".55"/><rect x="147" y="76" width="16" height="10" rx="2" fill="#F3C969"/><circle cx="155" cy="106" r="22" fill="#FFF8EC"/><path d="M137 104 l36 0 M137 112 l36 0" stroke="#C8102E" stroke-width="3"/></svg>
+</div>
+<p class="eyebrow" style="margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2340FF; position: relative">Promo design · Plano &amp; DFW</p>
+<h1 class="hero-h1" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(44px, 7vw, 88px); line-height: 1; letter-spacing: -0.03em; max-width: 960px; position: relative">Promos that get people <span class="hl">through your door.</span></h1>
+<p class="sub" style="margin: 0; font-size: 20px; line-height: 1.55; color: #45464D; max-width: 680px; position: relative">Flyers, Instagram posts, animated Reels, emails and text blasts for local shops, restaurants and service businesses. Branded to you and ready to post in 24 hours.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; position: relative">
+<button type="button" data-quote class="btn-primary" style="font-family: inherit; font-size: inherit; border: 0; cursor: pointer; background: #2340FF; color: #FFFFFF; font-weight: 600; padding: 16px 28px; border-radius: 999px">Get a free mockup</button>
+<a href="#work" class="btn-ghost" style="border: 1.5px solid #121212; color: #121212; text-decoration: none; font-weight: 600; padding: 15px 28px; border-radius: 999px">See the work</a>
 </div>
 </section>
 
@@ -297,7 +330,7 @@ Jan 1 · 9am – 2pm</p>
 <div style="background: #FFFFFF; border: 1px solid #E2E2DC; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 20px">Full + motion</p>
 <p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 44px">$350</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #45464D">Everything in Full, plus an animated Reel and an animated email header. Motion gets more reach.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #45464D">Everything in Full, plus an animated Reel made from your photos or phone clips, and an animated email header.</p>
 </div>
 <div style="background: #FFFFFF; border: 1px solid #E2E2DC; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 20px">Season pass</p>
@@ -311,6 +344,25 @@ Jan 1 · 9am – 2pm</p>
 <div style="display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #2340FF">03</p><p style="margin: 0; font-size: 16px; line-height: 1.55">One round of changes, included.</p></div>
 <div style="display: flex; flex-direction: column; gap: 8px"><p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #2340FF">04</p><p style="margin: 0; font-size: 16px; line-height: 1.55">Ready-to-post files for print, Instagram and email.</p></div>
 </div>
+</section>
+
+<section id="how" style="display: flex; flex-direction: column; gap: 32px; padding-bottom: 112px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 44px; letter-spacing: -0.02em">How it works</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<div style="background: #FFFFFF; border: 1px solid #E2E2DC; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2340FF">You bring</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6">Your logo, photos or phone clips of your shop and products, and the offer you want to run.</p>
+</div>
+<div style="background: #121212; color: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #8FA0FF">I make</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6">Everything else: designs, copy, captions and Reels, ready to post. Drafts within 24 hours of getting your materials, one round of changes included, and the final files are yours.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E2E2DC; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #45464D">Not in the package yet</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6">On-site photo or video shoots, running paid ads, or managing your account day to day.</p>
+</div>
+</div>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; max-width: 760px">Have something bigger in mind? Ask me. If it's not a fit, I'll tell you straight and point you to someone who does it.</p>
 </section>
 
 <section id="contact" style="background: #2340FF; color: #FFFFFF; border-radius: 28px; padding: 56px 40px; margin-bottom: 64px; display: flex; flex-direction: column; gap: 20px">
@@ -366,6 +418,50 @@ const CONTACT = {
   document.querySelectorAll("[data-quote]").forEach(b => b.addEventListener("click", () => dlg.showModal()));
   dlg.querySelector("[data-close]").addEventListener("click", () => dlg.close());
   dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+})();
+</script>
+<script>
+/* ===== Holiday theme =====
+   "auto" = on from Nov 15 through Dec 31 every year, off the rest of the year.
+   "on" or "off" = force it. */
+const SEASON = "auto";
+(function () {
+  const d = new Date(), m = d.getMonth(), day = d.getDate();
+  const inSeason = (m === 10 && day >= 15) || m === 11;
+  if (SEASON === "on" || (SEASON === "auto" && inSeason)) document.body.classList.add("holiday");
+})();
+</script>
+<script>
+(function () {
+  if (!document.body.classList.contains("holiday")) return;
+  const hero = document.querySelector(".hero");
+  const lights = hero.querySelector(".lights");
+  const colors = ["#FF3B3B", "#F3C969", "#3DDC84", "#4FA3FF", "#FF8BD1"];
+  const n = window.innerWidth < 600 ? 12 : 26;
+  for (let i = 0; i < n; i++) {
+    const b = document.createElement("span");
+    b.className = "bulb";
+    const c = colors[i % colors.length];
+    b.style.background = c; b.style.color = c;
+    b.style.marginTop = (i % 2 ? 10 : 4) + "px";
+    b.style.animationDelay = (i * 0.37 % 2.4) + "s";
+    lights.appendChild(b);
+  }
+  const snow = hero.querySelector(".snow");
+  const h = hero.offsetHeight;
+  for (let i = 0; i < 40; i++) {
+    const f = document.createElement("span");
+    f.className = "flake";
+    const size = 3 + Math.random() * 5;
+    f.style.width = f.style.height = size + "px";
+    f.style.left = Math.random() * 100 + "%";
+    f.style.setProperty("--h", h + "px");
+    f.style.setProperty("--drift", (Math.random() * 60 - 30) + "px");
+    f.style.animationDuration = (7 + Math.random() * 8) + "s";
+    f.style.animationDelay = (-Math.random() * 15) + "s";
+    f.style.opacity = 0.5 + Math.random() * 0.45;
+    snow.appendChild(f);
+  }
 })();
 </script>
 </body>
